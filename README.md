@@ -110,7 +110,7 @@ Developed using PHP & MySQL with modules for:
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 -  35+ Public Repositories
 - Practical PHP & MySQL Projects
