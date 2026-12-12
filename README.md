@@ -1,21 +1,24 @@
-<h1 align="center">Hi , I'm Benjamin Maosa Mosweta</h1>
+<h1 align="center">Hi, I'm Benjamin Maosa Mosweta</h1>
 
-<h3 align="center">ICT Support Specialist | Systems Administrator | PHP Web Developer</h3>
+<h3 align="center">ICT Support Specialist &bull; Systems Administrator &bull; PHP Web Developer</h3>
 
 <p align="center">
-Building practical technology solutions through ICT Support, Systems Administration, and Web Development.
+  Building practical technology solutions through ICT support, systems administration, and web development.
+</p>
+
+<p align="center">
+  <a href="https://moswettta.github.io/MaosaDevPortfolio/">Portfolio</a> &bull;
+  <a href="https://www.linkedin.com/in/benjamin-maosa/">LinkedIn</a> &bull;
+  <a href="mailto:benjaminmosweta@gmail.com">Email</a>
 </p>
 
 ---
 
-##  About Me
+## About Me
 
-I'm an **ICT Support Specialist** and **PHP Web Developer** with hands-on experience in IT support, systems administration, network troubleshooting, and building business management systems.
+I am an **ICT Support Specialist**, **Systems Administrator**, and **PHP Web Developer** with hands-on experience in technical support, network troubleshooting, and building practical business management systems. I focus on developing reliable tools that streamline operations while continuously sharpening my engineering and infrastructure skills.
 
-I enjoy developing practical solutions that improve business operations while continuously learning new technologies and best practices.
-
-I'm currently looking for:
-
+### Currently Open To
 - Graduate Trainee Opportunities
 - ICT Support & Help Desk Roles
 - International Remote Opportunities
@@ -24,142 +27,63 @@ I'm currently looking for:
 
 ---
 
-##  Tech Stack
+## Tech Stack
 
-### Programming Languages
-- PHP
-- React js
-- JavaScript
-- HTML5
-- CSS3
-- SQL
+### Languages & Web Development
+- **Languages & Markup:** PHP, JavaScript, SQL, HTML5, CSS3
+- **Frontend:** React.js
+- **Databases:** MySQL, MariaDB, PostgreSQL
 
-Database
-- MySQL
-- MariaDB
-- postgress
-
-### ICT Support
-- Windows Administration
-- Linux Administration
+### ICT Support & Systems Administration
+- Windows Administration & Linux Administration
 - Microsoft 365
 - Hardware & Software Troubleshooting
-- Preventive Maintenance
-- Network Configuration
-- LAN/WAN
-- DNS
-- DHCP
-- Printer Support
+- Preventive Maintenance & Printer Support
+- Network Configuration (LAN/WAN, DNS, DHCP)
 
-### Tools
-- Git
-- GitHub
-- XAMPP
-- VS Code
-- phpMyAdmin
+### Developer & Design Tools
+- Git & GitHub
+- VS Code, XAMPP, phpMyAdmin
 - Figma
 
 ---
 
-#  Featured Projects
+## Featured Projects
 
-###  Veterinary Booking System
-A complete veterinary appointment management system with:
+### Veterinary Booking System
+A role-based veterinary appointment management platform featuring:
+- Portals for Pet Owners, Receptionists, Veterinarians, and Administrators
+- Appointment scheduling and operational reporting
 
-- Pet Owner Portal
-- Receptionist Dashboard
-- Veterinarian Dashboard
-- Administrator Dashboard
-- Appointment Scheduling
-- Reports
-
----
-
-###  Garage Management System
-
-A role-based garage management system featuring:
-
-- Vehicle Records
-- Service Tracking
-- Mechanics Management
-- Invoicing
-- Reports
-
----
+### Garage Management System
+A workshop management application covering:
+- Vehicle records and service tracking
+- Mechanics management, invoicing, and reports
 
 ### Car Wash Management System
+A web application for day-to-day car wash operations:
+- Customer and service management
+- Payment tracking and daily reports
 
-A web application for managing:
-
-- Customers
-- Services
-- Payments
-- Daily Reports
-
----
-
-###   School Management System
-
-Developed using PHP & MySQL with modules for:
-
-- Student Management
-- Teachers
-- Attendance
-- Results
-- Reports
+### School Management System
+Built with **PHP & MySQL** to support academic and administrative workflows:
+- Student and teacher management
+- Attendance tracking, results, and reports
 
 ---
 
-## GitHub Stats
+## GitHub & Career Focus
 
--  35+ Public Repositories
-- Practical PHP & MySQL Projects
-- Active Contributor
-- Continuously Learning
-
----
-
-##  Portfolio
-
-🔗 **Portfolio**
-
-https://moswettta.github.io/MaosaDevPortfolio/
+- **35+ Public Repositories** spanning practical PHP, MySQL, and web system builds
+- **Focus Areas:** ICT Support, Systems Administration, IT Infrastructure, Technical Support, Help Desk, PHP Development, Business Automation, and AI-assisted Solutions
+- **Approach:** Building real-world systems that solve everyday business challenges while continuously learning modern best practices
 
 ---
 
-##  LinkedIn
+## Connect
 
-🔗
+- **Portfolio:** [https://moswettta.github.io/MaosaDevPortfolio/](https://moswettta.github.io/MaosaDevPortfolio/)
+- **LinkedIn:** [https://www.linkedin.com/in/benjamin-maosa/](https://www.linkedin.com/in/benjamin-maosa/)
+- **Email:** [benjaminmosweta@gmail.com](mailto:benjaminmosweta@gmail.com)
 
-https://www.linkedin.com/in/benjamin-maosa/
-
----
-
-##  Contact Me
-
-📧 Email
-
-benjaminmosweta@gmail.com
-
----
-
-## Career Interests
-
-- ICT Support
-- Systems Administration
-- IT Infrastructure
-- Technical Support
-- Help Desk
-- PHP Development
-- Business Automation
-- AI-assisted Solutions
-
----
-
-##  Fun Fact
-
-I enjoy building real-world systems that solve everyday business challenges while continually improving my skills in ICT support and software development.
-
----
-
-Feel free to explore my repositories, provide feedback, or collaborate on exciting projects.
+Feel free to explore my repositories, share feedback, or reach out to collaborate on practical projects.
