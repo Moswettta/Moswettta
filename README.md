@@ -3,10 +3,11 @@
 <h3 align="center">ICT Support Specialist &bull; Systems Administrator &bull; PHP Web Developer</h3>
 
 <p align="center">
-  Building practical technology solutions through ICT support, systems administration, and web development.
+  Founder of <a href="https://www.maosawebservice.co.ke/">Maosa Tech Web Services</a> &mdash; building practical technology solutions through ICT support, systems administration, and web development.
 </p>
 
 <p align="center">
+  <a href="https://www.maosawebservice.co.ke/">Company Website</a> &bull;
   <a href="https://moswettta.github.io/MaosaDevPortfolio/">Portfolio</a> &bull;
   <a href="https://www.linkedin.com/in/benjamin-maosa/">LinkedIn</a> &bull;
   <a href="mailto:benjaminmosweta@gmail.com">Email</a>
@@ -16,14 +17,14 @@
 
 ## About Me
 
-I am an **ICT Support Specialist**, **Systems Administrator**, and **PHP Web Developer** with hands-on experience in technical support, network troubleshooting, and building practical business management systems. I focus on developing reliable tools that streamline operations while continuously sharpening my engineering and infrastructure skills.
+I am an **ICT Support Specialist**, **Systems Administrator**, and **PHP Web Developer**, and the founder of **[Maosa Tech Web Services](https://www.maosawebservice.co.ke/)**. I bring hands-on experience in technical support, network troubleshooting, and building practical business management systems that streamline day-to-day operations.
 
 ### Currently Open To
 - Graduate Trainee Opportunities
 - ICT Support & Help Desk Roles
 - International Remote Opportunities
 - Open Source Collaboration
-- Freelance Web Development Projects
+- Freelance & Agency Web Development Projects via [Maosa Tech Web Services](https://www.maosawebservice.co.ke/)
 
 ---
 
@@ -82,8 +83,9 @@ Built with **PHP & MySQL** to support academic and administrative workflows:
 
 ## Connect
 
+- **Company:** [Maosa Tech Web Services](https://www.maosawebservice.co.ke/)
 - **Portfolio:** [https://moswettta.github.io/MaosaDevPortfolio/](https://moswettta.github.io/MaosaDevPortfolio/)
 - **LinkedIn:** [https://www.linkedin.com/in/benjamin-maosa/](https://www.linkedin.com/in/benjamin-maosa/)
 - **Email:** [benjaminmosweta@gmail.com](mailto:benjaminmosweta@gmail.com)
 
-Feel free to explore my repositories, share feedback, or reach out to collaborate on practical projects.
+Feel free to explore my repositories, visit [Maosa Tech Web Services](https://www.maosawebservice.co.ke/), or reach out to collaborate on practical projects.
